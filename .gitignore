@@ -1,0 +1,29 @@
+
+# Visual Studio user files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build output folders
+x64/
+x86/
+Debug/
+Release/
+
+# Compiled files
+*.obj
+*.pdb
+*.ilk
+*.pch
+*.ipch
+*.idb
+
+# Build tracking files
+*.tlog
+*.lastbuildstate
+
+# Temporary files
+*.tmp
+*.log
