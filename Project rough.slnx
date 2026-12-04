@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Project rough.vcxproj" Id="9ea24462-20a3-4f09-987c-e795f18b27a9" />
+</Solution>
